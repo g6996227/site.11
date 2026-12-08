@@ -1,0 +1,13 @@
+.section {
+  padding: 12rem 0;
+  background-color: #f4f5f6;
+}
+
+.section--light {
+  background-color: var(--light);
+}
+
+.section--dark {
+  background-color: var(--primary);
+  color: var(--light);
+}
